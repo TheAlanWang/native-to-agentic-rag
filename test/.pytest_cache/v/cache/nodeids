@@ -1,0 +1,10 @@
+[
+  "test_routes.py::test_route_answer_quality_not_useful",
+  "test_routes.py::test_route_answer_quality_useful",
+  "test_routes.py::test_route_hallucinations_end",
+  "test_routes.py::test_route_hallucinations_grounded",
+  "test_routes.py::test_route_hallucinations_retry",
+  "test_routes.py::test_route_hallucinations_websearch",
+  "test_routes.py::test_route_relevance_generate",
+  "test_routes.py::test_route_relevance_websearch"
+]
